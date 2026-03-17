@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "bess-opt"
+version = "0.1.0"
+description = "Two-stage DA/ID BESS optimizer with LSTM price forecast for the German electricity market"
+requires-python = ">=3.11"
+dependencies = [
+    "pyomo>=6.7.0",
+    "numpy>=1.26.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.4.0",
+    "joblib>=1.3.0",
+    "entsoe-py>=0.6.0",
+    "requests>=2.31.0",
+    "torch>=2.2.0",
+    "dash>=2.16.0",
+    "plotly>=5.20.0",
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.1.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

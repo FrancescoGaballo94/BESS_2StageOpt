@@ -1,0 +1,49 @@
+# ── Virtual environments ───────────────────────────────────────────────────
+Bessvenv/
+.venv/
+venv/
+env/
+
+# ── Python compiled ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter ────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model artefacts (regenerate via scripts/train_forecast.py) ─────────────
+models/*.pth
+models/*.pkl
+models/*.pt
+!models/.gitkeep
+
+# ── Data (regenerate via scripts/fetch_prices.py + fetch_features.py) ──────
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.json
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ── Secrets / API keys ─────────────────────────────────────────────────────
+.env
+*.env
+configs/secrets.yaml
+configs/secrets.json
+
+# ── Test / coverage cache ──────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE ────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+
+# ── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
